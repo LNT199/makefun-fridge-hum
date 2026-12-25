@@ -1,4 +1,4 @@
-"""Print the smart fridge's confession and save it when possible."""
+"""Print the fridge confession and save it when the output path is writable."""
 
 ENTRY = "Mia, I ate 'DO NOT TOUCH' at 2 a.m. Now every hum sounds guilty."
 
